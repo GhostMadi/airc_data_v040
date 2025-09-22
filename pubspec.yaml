@@ -1,0 +1,24 @@
+name: airc_data
+description: Offline P2P over BLE with groups, ACKs, retries, relay, store-and-forward, E2E (AES-GCM over ECDH), file resume & hash, iOS restoration, Android service.
+version: 0.4.0-secure
+publish_to: "none"
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.airc.airc_data
+        pluginClass: AircDataPlugin
+      ios:
+        pluginClass: AircDataPlugin
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
